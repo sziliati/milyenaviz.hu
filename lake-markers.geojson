@@ -1,0 +1,23 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Keszthely",
+                "temp": 24.1,
+                "svg": [
+                    92,
+                    325
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    17.244,
+                    46.768
+                ]
+            }
+        }
+    ]
+}
